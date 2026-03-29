@@ -1,4 +1,14 @@
 import { Injectable } from '@nestjs/common';
 
 @Injectable()
-export class CatService {}
+export class CatService {
+    public getHello(): string {
+         return "Meov";
+       }
+
+       public introduce(): string{
+        return "my name is Tom";
+       } 
+}
+
+
